@@ -1,2 +1,4 @@
 ,label,confidence,x1,y1,x2,y2
 0,wine glass,0.87,426,174,751,739
+1,book,0.3,158,844,1033,1417
+2,dining table,0.24,0,13,1198,1600
